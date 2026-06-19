@@ -21,7 +21,7 @@ The project is a premium, developer-focused static landing page designed using a
 The project has a clean and minimalist structure:
 
 ```bash
-d:/AbhijeetProject/
+d:/Task-1/
 ├── index.html   # Main structural sitemap and content markup
 └── style.css    # Master stylesheet (External styles & Design tokens)
 ```
